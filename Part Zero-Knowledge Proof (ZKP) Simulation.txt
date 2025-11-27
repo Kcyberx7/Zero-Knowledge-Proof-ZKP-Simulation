@@ -1,0 +1,4 @@
+PyCharmMiscProject  C:\Users\Keti Sepherteladze\PyCharmMiscProject
+  message_rsa_decrypted.txt
+External Libraries
+Scratches and Consoles
